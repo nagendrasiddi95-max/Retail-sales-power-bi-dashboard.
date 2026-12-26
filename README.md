@@ -1,98 +1,42 @@
-# Retail Sales Analysis Using SQL (MySQL)
+# Spicar Capital – Power BI Dashboard Project
 
 ## Project Overview
 
-This project focuses on analyzing retail sales data using MySQL to understand sales performance, customer purchasing behaviour, and product trends.
+This project was completed in the context of Spicar Capital and focuses on using Microsoft Power BI for data analysis and business intelligence.
 
-The objective is to transform raw retail transaction data into meaningful business insights using SQL queries and analytical techniques.
-
-## Business Objectives
-
-- Analyze overall retail sales performance.
-- Understand customer purchasing behaviour.
-- Identify product and category performance.
-- Explore sales trends across different time periods.
-- Answer business-oriented questions using SQL.
+The objective was to work with data in Power BI and present information through visual reports that support data understanding and business decision-making.
 
 ## Tools & Technologies
 
-- **Database:** MySQL
-- **Query Language:** SQL
-- **Data Format:** CSV
-
-## SQL Skills Applied
-
-- Data Exploration
-- Data Cleaning and Validation
-- Handling NULL Values
-- Aggregate Functions
-- GROUP BY and HAVING
-- ORDER BY and Filtering
-- CASE Statements
-- Common Table Expressions (CTEs)
-- Joins
-- Window Functions
-- Date-Based Analysis
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualisation
+- Business Intelligence
 
 ## Project Workflow
 
-### 1. Database Preparation
-- Imported retail transaction data into MySQL.
-- Created the required database and table.
-- Examined the dataset structure.
+1. **Data Preparation** – Prepare the source data for analysis.
+2. **Data Transformation** – Use Power Query to organise and transform data.
+3. **Data Analysis** – Apply Power BI analytical capabilities.
+4. **Visualisation** – Present information through charts, reports and dashboard elements.
+5. **Reporting** – Communicate information in a clear and understandable format.
 
-### 2. Data Cleaning
-- Checked for missing and NULL values.
-- Identified inconsistent categorical values.
-- Performed data validation and standardization.
+## Project Objective
 
-### 3. Exploratory Data Analysis
-- Examined sales and profit performance.
-- Analyzed customer purchasing patterns.
-- Explored product and category performance.
-- Investigated sales trends over time.
+To apply Power BI skills to a practical business intelligence project and develop an interactive, visual approach to data analysis.
 
-### 4. Business Analysis
-- Developed SQL queries to solve business questions.
-- Used aggregations and analytical functions.
-- Extracted insights to support business decision-making.
+## Skills Demonstrated
 
-## Business Questions
-
-The project addresses 10 business-oriented questions using SQL to explore retail sales performance and customer behaviour.
+- Power BI report development
+- Data preparation and transformation
+- Business intelligence
+- Data visualisation
+- Analytical thinking
 
 ## Project Screenshots
 
-### SQL Query Execution
-![SQL Query Results](screenshots/sql-query-results.png)
-
-### Data Analysis
-![Retail Data Analysis](screenshots/retail-analysis.png)
-
-## Repository Structure
-
-```text
-Retail-Sales-Analysis/
-│
-├── README.md
-├── retail_sales_analysis.sql
-├── dataset/
-│   └── retail_sales.csv
-└── screenshots/
-    ├── sql-query-results.png
-    └── retail-analysis.png
-```
-
-## Key Learnings
-
-- Improved practical SQL query-writing skills.
-- Developed experience in data cleaning and validation.
-- Applied SQL analytical techniques to retail datasets.
-- Strengthened business problem-solving and data interpretation skills.
-
-## Conclusion
-
-This project demonstrates the application of MySQL and SQL for retail data analysis, from data preparation and validation to exploratory analysis and business-focused querying.
+_Add screenshots of the actual Power BI dashboard here._
 
 ## Author
 
@@ -100,9 +44,5 @@ This project demonstrates the application of MySQL and SQL for retail data analy
 
 Aspiring Data Analyst
 
-- GitHub: [nagendrasiddi95-max](https://github.com/nagendrasiddi95-max)
-- LinkedIn: [Nagendra Reddy](https://www.linkedin.com/in/nagendra-siddida/)
-
----
-
-*Part of my Data Analytics portfolio.*
+- GitHub: https://github.com/nagendrasiddi95-max
+- LinkedIn: https://www.linkedin.com/in/nagendra-siddida/
