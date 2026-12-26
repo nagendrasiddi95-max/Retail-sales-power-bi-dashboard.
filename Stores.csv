@@ -1,0 +1,16 @@
+Store ID,Store Name,City,Region
+S001,Chennai Retail Hub,Chennai,South
+S002,Bengaluru Retail Hub,Bengaluru,South
+S003,Hyderabad Retail Hub,Hyderabad,South
+S004,Kochi Retail Hub,Kochi,South
+S005,Coimbatore Retail Hub,Coimbatore,South
+S006,Mumbai Retail Hub,Mumbai,West
+S007,Pune Retail Hub,Pune,West
+S008,Ahmedabad Retail Hub,Ahmedabad,West
+S009,Delhi Retail Hub,Delhi,North
+S010,Jaipur Retail Hub,Jaipur,North
+S011,Lucknow Retail Hub,Lucknow,North
+S012,Kolkata Retail Hub,Kolkata,East
+S013,Bhubaneswar Retail Hub,Bhubaneswar,East
+S014,Guwahati Retail Hub,Guwahati,East
+S015,Indore Retail Hub,Indore,Central

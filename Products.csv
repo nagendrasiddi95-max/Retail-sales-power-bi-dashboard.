@@ -1,0 +1,151 @@
+Product ID,Product Name,Category,Subcategory,Unit Cost
+P0001,Audio Item 001,Electronics,Audio,347.98
+P0002,Audio Item 002,Electronics,Audio,2922.81
+P0003,Audio Item 003,Electronics,Audio,7663.58
+P0004,Computing Item 004,Electronics,Computing,8018.88
+P0005,Computing Item 005,Electronics,Computing,4701.6
+P0006,Computing Item 006,Electronics,Computing,315.4
+P0007,Mobile Accessories Item 007,Electronics,Mobile Accessories,5999.75
+P0008,Mobile Accessories Item 008,Electronics,Mobile Accessories,11374.36
+P0009,Mobile Accessories Item 009,Electronics,Mobile Accessories,11818.95
+P0010,Audio Item 010,Electronics,Audio,6772.77
+P0011,Computing Item 011,Electronics,Computing,5178.17
+P0012,Audio Item 012,Electronics,Audio,11372.15
+P0013,Audio Item 013,Electronics,Audio,1174.96
+P0014,Computing Item 014,Electronics,Computing,11209.08
+P0015,Mobile Accessories Item 015,Electronics,Mobile Accessories,9277.42
+P0016,Audio Item 016,Electronics,Audio,413.11
+P0017,Audio Item 017,Electronics,Audio,3867.29
+P0018,Audio Item 018,Electronics,Audio,6660.06
+P0019,Mobile Accessories Item 019,Electronics,Mobile Accessories,5929.78
+P0020,Audio Item 020,Electronics,Audio,11569.53
+P0021,Computing Item 021,Electronics,Computing,11864.12
+P0022,Computing Item 022,Electronics,Computing,7640.5
+P0023,Computing Item 023,Electronics,Computing,9808.45
+P0024,Audio Item 024,Electronics,Audio,731.63
+P0025,Audio Item 025,Electronics,Audio,5313.24
+P0026,Audio Item 026,Electronics,Audio,4161.96
+P0027,Audio Item 027,Electronics,Audio,2901.65
+P0028,Computing Item 028,Electronics,Computing,2706.81
+P0029,Mobile Accessories Item 029,Electronics,Mobile Accessories,4065.01
+P0030,Computing Item 030,Electronics,Computing,8720.12
+P0031,Home Decor Item 031,Home & Kitchen,Home Decor,11292.7
+P0032,Home Decor Item 032,Home & Kitchen,Home Decor,10168.92
+P0033,Kitchenware Item 033,Home & Kitchen,Kitchenware,1211.74
+P0034,Kitchenware Item 034,Home & Kitchen,Kitchenware,4530.41
+P0035,Kitchenware Item 035,Home & Kitchen,Kitchenware,1520.79
+P0036,Home Decor Item 036,Home & Kitchen,Home Decor,10670.54
+P0037,Kitchenware Item 037,Home & Kitchen,Kitchenware,2158.59
+P0038,Appliances Item 038,Home & Kitchen,Appliances,2828.92
+P0039,Home Decor Item 039,Home & Kitchen,Home Decor,952.13
+P0040,Kitchenware Item 040,Home & Kitchen,Kitchenware,9596.31
+P0041,Appliances Item 041,Home & Kitchen,Appliances,8715.14
+P0042,Appliances Item 042,Home & Kitchen,Appliances,4151.39
+P0043,Kitchenware Item 043,Home & Kitchen,Kitchenware,5060.18
+P0044,Home Decor Item 044,Home & Kitchen,Home Decor,2420.98
+P0045,Appliances Item 045,Home & Kitchen,Appliances,1417.22
+P0046,Kitchenware Item 046,Home & Kitchen,Unknown,7758.22
+P0047,Kitchenware Item 047,Home & Kitchen,Kitchenware,3230.46
+P0048,Home Decor Item 048,Home & Kitchen,Home Decor,10856.63
+P0049,Home Decor Item 049,Home & Kitchen,Home Decor,5532.79
+P0050,Home Decor Item 050,Home & Kitchen,Home Decor,5645.4
+P0051,Kitchenware Item 051,Home & Kitchen,Kitchenware,9731.21
+P0052,Appliances Item 052,Home & Kitchen,Appliances,2312.43
+P0053,Kitchenware Item 053,Home & Kitchen,Kitchenware,2266.49
+P0054,Appliances Item 054,Home & Kitchen,Appliances,10168.27
+P0055,Home Decor Item 055,Home & Kitchen,Home Decor,1504.53
+P0056,Home Decor Item 056,Home & Kitchen,Home Decor,907.01
+P0057,Kitchenware Item 057,Home & Kitchen,Kitchenware,6124.37
+P0058,Home Decor Item 058,Home & Kitchen,Home Decor,2912.67
+P0059,Appliances Item 059,Home & Kitchen,Appliances,717.11
+P0060,Home Decor Item 060,Home & Kitchen,Home Decor,2569.67
+P0061,Footwear Item 061,Fashion,Footwear,4333.15
+P0062,Footwear Item 062,Fashion,Footwear,8520.83
+P0063,Men's Wear Item 063,Fashion,Men's Wear,11013.23
+P0064,Women's Wear Item 064,Fashion,Women's Wear,3882.59
+P0065,Footwear Item 065,Fashion,Footwear,10088.71
+P0066,Women's Wear Item 066,Fashion,Women's Wear,6395.33
+P0067,Footwear Item 067,Fashion,Footwear,10762.76
+P0068,Women's Wear Item 068,Fashion,Women's Wear,11628.83
+P0069,Women's Wear Item 069,Fashion,Women's Wear,1383.53
+P0070,Men's Wear Item 070,Fashion,Men's Wear,1922.09
+P0071,Footwear Item 071,Fashion,Footwear,5268.13
+P0072,Women's Wear Item 072,Fashion,Women's Wear,4795.05
+P0073,Men's Wear Item 073,Fashion,Men's Wear,7934.45
+P0074,Men's Wear Item 074,Fashion,Men's Wear,10513.15
+P0075,Women's Wear Item 075,Fashion,Women's Wear,6274.57
+P0076,Footwear Item 076,Fashion,Footwear,6198.39
+P0077,Men's Wear Item 077,Fashion,Men's Wear,9766.61
+P0078,Men's Wear Item 078,Fashion,Men's Wear,3956.07
+P0079,Women's Wear Item 079,Fashion,Women's Wear,5208.02
+P0080,Men's Wear Item 080,Fashion,Men's Wear,1900.75
+P0081,Footwear Item 081,Fashion,Footwear,8745.51
+P0082,Men's Wear Item 082,Fashion,Men's Wear,9724.58
+P0083,Footwear Item 083,Fashion,Footwear,1939.11
+P0084,Footwear Item 084,Fashion,Footwear,4478.42
+P0085,Women's Wear Item 085,Fashion,Women's Wear,1160.41
+P0086,Women's Wear Item 086,Fashion,Women's Wear,5804.09
+P0087,Men's Wear Item 087,Fashion,Men's Wear,496.7
+P0088,Men's Wear Item 088,Fashion,Men's Wear,6940.63
+P0089,Footwear Item 089,Fashion,Footwear,5352.81
+P0090,Footwear Item 090,Fashion,Footwear,10856.16
+P0091,Household Item 091,Grocery,Household,1762.08
+P0092,Household Item 092,Grocery,Household,9854.53
+P0093,Beverages Item 093,Grocery,Beverages,5005.32
+P0094,Beverages Item 094,Grocery,Beverages,3017.95
+P0095,Beverages Item 095,Grocery,Beverages,146.36
+P0096,Packaged Food Item 096,Grocery,Packaged Food,6683.29
+P0097,Packaged Food Item 097,Grocery,Packaged Food,2842.2
+P0098,Household Item 098,Grocery,Household,8591.46
+P0099,Beverages Item 099,Grocery,Beverages,6346.07
+P0100,Household Item 100,Grocery,Household,5848.08
+P0101,Packaged Food Item 101,Grocery,Packaged Food,11777.7
+P0102,Household Item 102,Grocery,Household,5709.74
+P0103,Beverages Item 103,Grocery,Beverages,5030.41
+P0104,Household Item 104,Grocery,Household,4285.45
+P0105,Packaged Food Item 105,Grocery,Packaged Food,10728.61
+P0106,Packaged Food Item 106,Grocery,Packaged Food,10383.65
+P0107,Household Item 107,Grocery,Household,4908.42
+P0108,Packaged Food Item 108,Grocery,Packaged Food,7998.82
+P0109,Household Item 109,Grocery,Household,4861.04
+P0110,Beverages Item 110,Grocery,Beverages,8664.36
+P0111,Packaged Food Item 111,Grocery,Packaged Food,6400.92
+P0112,Household Item 112,Grocery,Household,2672.12
+P0113,Household Item 113,Grocery,Household,5969.34
+P0114,Household Item 114,Grocery,Household,3674.99
+P0115,Household Item 115,Grocery,Household,5066.71
+P0116,Packaged Food Item 116,Grocery,Packaged Food,7877.76
+P0117,Packaged Food Item 117,Grocery,Packaged Food,4619.08
+P0118,Packaged Food Item 118,Grocery,Packaged Food,5862.7
+P0119,Packaged Food Item 119,Grocery,Packaged Food,3451.54
+P0120,Packaged Food Item 120,Grocery,Packaged Food,2993.2
+P0121,Personal Care Item 121,Beauty,Personal Care,5140.93
+P0122,Skincare Item 122,Beauty,Unknown,5986.16
+P0123,Haircare Item 123,Beauty,Haircare,5031.35
+P0124,Haircare Item 124,Beauty,Haircare,189.31
+P0125,Personal Care Item 125,Beauty,Personal Care,5811.03
+P0126,Skincare Item 126,Beauty,Skincare,10742.07
+P0127,Skincare Item 127,Beauty,Skincare,740.55
+P0128,Personal Care Item 128,Beauty,Personal Care,987.05
+P0129,Personal Care Item 129,Beauty,Personal Care,11055.49
+P0130,Skincare Item 130,Beauty,Skincare,7622.75
+P0131,Personal Care Item 131,Beauty,Personal Care,7167.56
+P0132,Personal Care Item 132,Beauty,Personal Care,4505.33
+P0133,Haircare Item 133,Beauty,Haircare,9503.69
+P0134,Haircare Item 134,Beauty,Haircare,3150.23
+P0135,Personal Care Item 135,Beauty,Personal Care,8295.39
+P0136,Skincare Item 136,Beauty,Skincare,9905.72
+P0137,Haircare Item 137,Beauty,Haircare,1000.27
+P0138,Personal Care Item 138,Beauty,Personal Care,4329.97
+P0139,Personal Care Item 139,Beauty,Personal Care,6683.97
+P0140,Personal Care Item 140,Beauty,Personal Care,3180.76
+P0141,Personal Care Item 141,Beauty,Personal Care,5856.35
+P0142,Personal Care Item 142,Beauty,Personal Care,9209.18
+P0143,Personal Care Item 143,Beauty,Personal Care,10022.7
+P0144,Skincare Item 144,Beauty,Skincare,912.11
+P0145,Haircare Item 145,Beauty,Haircare,1774.45
+P0146,Skincare Item 146,Beauty,Unknown,10524.21
+P0147,Skincare Item 147,Beauty,Skincare,1545.53
+P0148,Personal Care Item 148,Beauty,Personal Care,88.34
+P0149,Skincare Item 149,Beauty,Skincare,11919.31
+P0150,Personal Care Item 150,Beauty,Unknown,10671.47
