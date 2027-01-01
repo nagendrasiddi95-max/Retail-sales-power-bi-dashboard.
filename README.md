@@ -1,128 +1,80 @@
-# Spicar Capital – Retail Sales Analysis Dashboard
+# Retail Sales Analysis – Power BI Sales Analysis
 
-## 1. Project Overview
+## Project Overview
 
-This project focuses on analyzing retail sales data and developing an interactive business intelligence dashboard using Microsoft Power BI.
+This project presents an interactive sales analysis dashboard developed using Microsoft Power BI. It helps understand business performance across customers, products, regions, stores, sales channels and order operations.
 
-The objective is to transform raw business data into meaningful visual insights that help understand sales performance, customer behaviour, product performance, regional performance, and returns.
+## Project Objectives
 
-## 2. Problem Statement
+- Analyse overall sales performance.
+- Understand customer-segment contribution.
+- Compare product and regional performance.
+- Monitor order status and product returns.
+- Support business decisions through interactive visualizations.
 
-Businesses need a clear understanding of their sales performance, customer segments, product contribution, and operational activities.
-
-This project uses Power BI to organize and visualize retail data so that important business patterns can be identified and communicated effectively.
-
-## 3. Project Objectives
-
-- Analyze retail sales performance.
-- Understand customer and product performance.
-- Compare sales across different regions.
-- Examine returns and operational performance.
-- Develop an interactive Power BI dashboard.
-- Present useful business insights through visualizations.
-
-## 4. Dataset Description
-
-The project repository contains the following data files:
-
-| Dataset | Description |
-|---|---|
-| Customers.csv | Customer information |
-| Orders.csv | Order information |
-| Order_Items.csv | Individual order item details |
-| Products.csv | Product information |
-| Stores.csv | Store information |
-
-The datasets are used as the source data for the Power BI analysis.
-
-## 5. Tools and Technologies
+## Tools Used
 
 - Microsoft Power BI
 - Power Query
-- DAX (Data Analysis Expressions)
+- DAX
 - Data Modelling
-- Data Visualization
 
-## 6. Data Preparation
+## Dataset
 
-Power Query was used for preparing and transforming the source data for analysis.
+The project uses sales-related datasets covering:
 
-The preparation workflow included reviewing the source tables, checking data structures, preparing fields for reporting, and organizing the data for dashboard development.
+- Customers
+- Orders
+- Order Items
+- Products
+- Stores
 
-## 7. Power BI Dashboard
+## Dashboard Pages
 
-The dashboard is organized into three analytical pages.
+### 1. Executive Overview
 
-### Page 1: Executive Overview
+Provides an overview of business performance through KPI cards and sales visualizations.
 
-Provides a high-level view of business performance, including revenue, customer segments, and regional performance.
+### 2. Product & Customer Insight
 
-### Page 2: Product & Customer Insight
+Explores product performance, customer segments and sales distribution.
 
-Focuses on product performance and customer-related analysis to help understand sales contribution and customer patterns.
+### 3. Operations & Returns
 
-### Page 3: Operations & Returns
+Analyses order statuses, return reasons and operational performance.
 
-Presents operational and returns-related information to support analysis of order outcomes and return patterns.
+## Key Business Insights
 
-## 8. Exploratory Data Analysis
+1. The Consumer customer segment contributes the largest share of revenue.
+2. The South region is the strongest revenue-generating region in the displayed analysis.
+3. Store revenue varies, with Coimbatore, Indore and Jaipur among the leading stores.
+4. Products reported as not expected or damaged are important return concerns.
+5. Cancelled and processing orders require operational monitoring.
 
-The project explores the following business dimensions:
+## Business Recommendations
 
-- Overall sales performance
-- Customer segment contribution
-- Regional sales performance
-- Product performance
-- Returns and operational trends
+1. Improve product descriptions, quality checks and packaging to reduce avoidable returns.
+2. Investigate the performance gap between regions and apply successful sales practices from stronger-performing locations.
 
-## 9. Key Business Insights
+## Dashboard Features
 
-The dashboard is designed to identify:
+- KPI cards
+- Interactive slicers
+- Sales trend analysis
+- Product and customer analysis
+- Regional and store comparisons
+- Order status analysis
+- Return reason analysis
 
-1. Differences in sales performance across regions.
-2. Customer segments contributing to business revenue.
-3. Products with stronger and weaker sales performance.
-4. Patterns in customer purchasing behaviour.
-5. Operational and product return trends.
+## Conclusion
 
-*Add the specific figures and evidence from your dashboard before final submission.*
+The project demonstrates how Power BI can transform sales data into an interactive dashboard. The analysis provides useful information about revenue, customers, products and operations to support data-driven business decisions.
 
-## 10. Business Recommendations
+## Author
 
-1. Review regional sales performance to identify areas that may need additional business attention.
-2. Use product performance analysis to support inventory and product planning.
-3. Study customer segment contribution to improve customer-focused business strategies.
-4. Examine return patterns to identify opportunities to improve operational processes.
+S. Nagendra Reddy
 
-## 11. Repository Structure
+**Project Type:** Data Analytics – Power BI
 
-```text
-Spicar-Capital-Power-BI/
-│
-├── Customers.csv
-├── Orders.csv
-├── Order_Items.csv
-├── Products.csv
-├── Stores.csv
-├── intern.pbix
-├── Screenshot 2026-12-26 212901.png
-├── Screenshot 2026-12-26 212921.png
-├── Screenshot 2026-12-26 213003.png
-└── README.md
-```
+**GitHub:** [https://github.com/nagendrasiddi95-max](https://github.com/nagendrasiddi95-max)
 
-## 12. Conclusion
-
-This project demonstrates the application of Microsoft Power BI for retail sales analysis and business intelligence.
-
-It provides an interactive way to explore sales, customers, products, regional performance, and returns. The dashboard helps convert business data into visual information that can support data-driven decision-making.
-
-## 13. Author
-
-**S Nagendra Reddy**
-
-Aspiring Data Analyst
-
-- GitHub: https://github.com/nagendrasiddi95-max
-- LinkedIn: https://www.linkedin.com/in/nagendra-siddida
-- 
