@@ -124,4 +124,5 @@ It provides an interactive way to explore sales, customers, products, regional p
 Aspiring Data Analyst
 
 - GitHub: https://github.com/nagendrasiddi95-max
-- LinkedIn: https://www.linkedin.com/in/nagendra-siddida/
+- LinkedIn: https://www.linkedin.com/in/nagendra-siddida
+- 
